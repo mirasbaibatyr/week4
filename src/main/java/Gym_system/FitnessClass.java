@@ -18,7 +18,6 @@ public class FitnessClass {
     public Trainers getTrainer() { return trainer; }
     public int getMaxParticipants() { return maxParticipants; }
     public String toString() {
-        // Добавлена проверка на null для тренера во избежание ошибок
         String trainerName = (trainer != null) ? trainer.getName() : "None";
         return "FitnessClass{id=" + id + ", name='" + name + "', trainer=" + trainerName + ", maxParticipants=" + maxParticipants + "}";
     }
